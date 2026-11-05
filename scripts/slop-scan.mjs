@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// slop-scan: static check of the mechanical master-design gates.
+// slop-scan: static check of the mechanical raktim-ranjit-design-skill gates.
 // Usage: node slop-scan.mjs <file|dir> [...] [--json] [--strict]
 // Exit 1 on any FAIL (or on REFLEX with --strict). Waive a REFLEX in CSS/TSX with:
 //   /* design-waive R1 · reason specific to this page, 24+ chars */

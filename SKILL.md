@@ -1,5 +1,5 @@
 ---
-name: master-design
+name: raktim-ranjit-design-skill
 description: Mandatory anti-slop design operating system for ANY UI work - websites, landing pages, dashboards, web apps, mobile flows, components, redesigns, animation. Brief-first, evidence-led, unique-by-construction: Design Read, mode, dials, one Signature Move, tiered slop gates (Floor/Reflex/Finish), Emil-Kowalski-grade craft and motion, accessibility and honesty gates, an automated slop-scan, and a mandatory visual verification pass. Load before writing or editing any frontend code, even small tweaks.
 version: 2.0.0
 ---

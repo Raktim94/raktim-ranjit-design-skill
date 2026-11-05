@@ -1,6 +1,8 @@
-# master-design: AI frontend design skill for Claude Code, Cursor and Codex
+# Raktim Ranjit Design Skill
 
-**master-design** is an open-source design skill and system prompt that makes AI coding agents build websites, landing pages, dashboards and apps that look designed instead of generated. It fights generic "AI slop" UI (Inter everywhere, purple gradients, three equal cards, centred heroes) with a process, a blacklist, a scanner and QA gates.
+> AI frontend design skill for Claude Code, Cursor and Codex. By [Raktim Ranjit](https://raktimranjit.com).
+
+This skill is an open-source design skill and system prompt that makes AI coding agents build websites, landing pages, dashboards and apps that look designed instead of generated. It fights generic "AI slop" UI (Inter everywhere, purple gradients, three equal cards, centred heroes) with a process, a blacklist, a scanner and QA gates.
 
 Works with Claude Code (as an Agent Skill), Cursor, Codex, Gemini CLI, Windsurf and any agent that accepts a system prompt.
 
@@ -12,18 +14,19 @@ Works with Claude Code (as an Agent Skill), Cursor, Codex, Gemini CLI, Windsurf 
 - **Motion and craft rules**: easing, timing, choreography, UI animation performance.
 - **Honesty rules**: no invented metrics, logos or testimonials.
 
-## Install (Claude Code)
-```bash
-git clone https://github.com/Raktim94/master-design ~/.claude/skills/master-design
-```
-Then ask your agent to design or redesign a page; the skill triggers on UI, UX, landing page and frontend design tasks.
+## Quick start
 
-## Use with Cursor, Codex, Gemini CLI
-Paste `MASTER-PROMPT.md` as the system or project prompt (or into `.cursor/rules`).
+**Claude Code** (one line):
+```bash
+curl -fsSL https://raw.githubusercontent.com/Raktim94/raktim-ranjit-design-skill/main/install.sh | bash
+```
+Restart Claude Code, then just ask: *"Design a landing page for my bakery"* or *"Redesign this dashboard"*. The skill loads on its own for UI, UX and frontend tasks. Re-run the same line to update.
+
+**Cursor, Codex, Gemini CLI, Windsurf**: paste [`MASTER-PROMPT.md`](MASTER-PROMPT.md) as the system or project prompt (Cursor: `.cursor/rules`).
 
 ## Run the scanner
 ```bash
-node scripts/slop-scan.mjs path/to/your/site
+node ~/.claude/skills/raktim-ranjit-design-skill/scripts/slop-scan.mjs path/to/your/site
 ```
 
 ## Layout
@@ -38,4 +41,4 @@ node scripts/slop-scan.mjs path/to/your/site
 Ideas are paraphrased and reorganised, with attribution, from Hallmark (MIT), Emil Kowalski's skills (MIT) and Impeccable (Apache-2.0), plus WCAG 2.2 and Apple HIG principles. See `references/sources.md`.
 
 ## License
-MIT. Built by [Raktim Ranjit](https://github.com/Raktim94).
+MIT. Built by [Raktim Ranjit](https://raktimranjit.com) · [GitHub](https://github.com/Raktim94) · [All official links](https://raktimranjit.com/links)

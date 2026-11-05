@@ -1,6 +1,6 @@
 # QA Gates v2 - nothing ships with an open FLOOR or REFLEX finding
 
-Run `node docs/skills/master-design/scripts/slop-scan.mjs <paths>` first (mechanical gates), then walk the judged gates, then verify visually.
+Run `node docs/skills/raktim-ranjit-design-skill/scripts/slop-scan.mjs <paths>` first (mechanical gates), then walk the judged gates, then verify visually.
 
 ## 1. Mechanical (slop-scan) - fix every FAIL, fix-or-waive every REFLEX
 ## 2. Visual verification (mandatory, batched)
