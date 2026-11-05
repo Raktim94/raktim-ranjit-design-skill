@@ -1,13 +1,41 @@
-# master-design
+# master-design: AI frontend design skill for Claude Code, Cursor and Codex
 
-A design skill and system prompt for coding agents (Claude Code, Cursor, Codex, Gemini CLI) that makes websites and apps look designed rather than generated.
+**master-design** is an open-source design skill and system prompt that makes AI coding agents build websites, landing pages, dashboards and apps that look designed instead of generated. It fights generic "AI slop" UI (Inter everywhere, purple gradients, three equal cards, centred heroes) with a process, a blacklist, a scanner and QA gates.
 
-- `SKILL.md` + `references/`: load as a Claude Code skill (copy this folder to `~/.claude/skills/master-design`).
-- `MASTER-PROMPT.md`: the same system as one self-contained prompt for any agent.
-- `scripts/slop-scan.mjs`: mechanical scanner for common generic-design tells.
+Works with Claude Code (as an Agent Skill), Cursor, Codex, Gemini CLI, Windsurf and any agent that accepts a system prompt.
+
+## What you get
+- **Design process**: design brief, one memorable signature move, OKLCH palette, type pairing, hero posture and layout, motion choreography, final report.
+- **Slop blacklist and scanner**: `scripts/slop-scan.mjs` flags generic tells (pure #000/#fff, default font stacks, tracked-caps labels, hero metric templates) in your HTML, CSS, JSX and TSX.
+- **Surface playbooks**: marketing and landing pages, dashboards and SaaS apps, portfolios, forms, e-commerce, local service sites.
+- **Accessibility and performance gates**: WCAG 2.2 AA, keyboard paths, contrast, reduced motion, Core Web Vitals (LCP, INP, CLS), Lighthouse.
+- **Motion and craft rules**: easing, timing, choreography, UI animation performance.
+- **Honesty rules**: no invented metrics, logos or testimonials.
+
+## Install (Claude Code)
+```bash
+git clone https://github.com/Raktim94/master-design ~/.claude/skills/master-design
+```
+Then ask your agent to design or redesign a page; the skill triggers on UI, UX, landing page and frontend design tasks.
+
+## Use with Cursor, Codex, Gemini CLI
+Paste `MASTER-PROMPT.md` as the system or project prompt (or into `.cursor/rules`).
+
+## Run the scanner
+```bash
+node scripts/slop-scan.mjs path/to/your/site
+```
+
+## Layout
+| Path | Purpose |
+|---|---|
+| `SKILL.md` | Skill entry point, precedence, scope detection |
+| `MASTER-PROMPT.md` | Whole system as one self-contained prompt |
+| `references/` | Blacklist, uniqueness engine, surfaces, craft and motion, QA gates, sources |
+| `scripts/` | `slop-scan.mjs`, `install-skills.sh` |
 
 ## Attribution
 Ideas are paraphrased and reorganised, with attribution, from Hallmark (MIT), Emil Kowalski's skills (MIT) and Impeccable (Apache-2.0), plus WCAG 2.2 and Apple HIG principles. See `references/sources.md`.
 
 ## License
-MIT, see `LICENSE`.
+MIT. Built by [Raktim Ranjit](https://github.com/Raktim94).
