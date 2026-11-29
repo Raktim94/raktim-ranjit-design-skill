@@ -1,0 +1,11 @@
+{
+  "name": "raktim-ranjit-design-skill",
+  "version": "2.0.0",
+  "description": "Anti-slop frontend design skill: brief-first process, slop blacklist, scanner and accessibility/performance QA gates for websites, landing pages and dashboards.",
+  "author": { "name": "Raktim Ranjit", "url": "https://raktimranjit.com" },
+  "homepage": "https://github.com/Raktim94/raktim-ranjit-design-skill",
+  "repository": "https://github.com/Raktim94/raktim-ranjit-design-skill",
+  "license": "MIT",
+  "keywords": ["design", "frontend", "ui", "ux", "accessibility", "skill", "anti-slop"],
+  "skills": ["./"]
+}
