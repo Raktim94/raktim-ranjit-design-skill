@@ -22,7 +22,19 @@ curl -fsSL https://raw.githubusercontent.com/Raktim94/raktim-ranjit-design-skill
 ```
 Restart Claude Code, then just ask: *"Design a landing page for my bakery"* or *"Redesign this dashboard"*. The skill loads on its own for UI, UX and frontend tasks. Re-run the same line to update.
 
+**Claude Code plugin** (updates with `/plugin update`):
+```
+/plugin marketplace add Raktim94/raktim-ranjit-design-skill
+/plugin install raktim-ranjit-design-skill --marketplace Raktim94/raktim-ranjit-design-skill
+```
+
 **Cursor, Codex, Gemini CLI, Windsurf**: paste [`MASTER-PROMPT.md`](MASTER-PROMPT.md) as the system or project prompt (Cursor: `.cursor/rules`).
+
+## Make your whole team use it
+Add this to a project's `CLAUDE.md` (or `AGENTS.md`) so every UI task loads it, for everyone, every time:
+```
+For any UI, UX or frontend work, load the raktim-ranjit-design-skill first and run its slop-scan before sign-off.
+```
 
 ## Run the scanner
 ```bash
