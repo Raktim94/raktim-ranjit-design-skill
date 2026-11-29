@@ -1,6 +1,6 @@
-# Raktim Ranjit Design Skill
+# Raktim Ranjit Design Skill: anti-slop AI frontend design skill for Claude Code, Cursor and Codex
 
-> AI frontend design skill for Claude Code, Cursor and Codex. By [Raktim Ranjit](https://raktimranjit.com).
+> Free, open-source Agent Skill (SKILL.md) that stops AI coding agents shipping generic, template-looking UI. By [Raktim Ranjit](https://raktimranjit.com).
 
 This skill is an open-source design skill and system prompt that makes AI coding agents build websites, landing pages, dashboards and apps that look designed instead of generated. It fights generic "AI slop" UI (Inter everywhere, purple gradients, three equal cards, centred heroes) with a process, a blacklist, a scanner and QA gates.
 
@@ -28,7 +28,14 @@ Restart Claude Code, then just ask: *"Design a landing page for my bakery"* or *
 /plugin install raktim-ranjit-design-skill --marketplace Raktim94/raktim-ranjit-design-skill
 ```
 
-**Cursor, Codex, Gemini CLI, Windsurf**: paste [`MASTER-PROMPT.md`](MASTER-PROMPT.md) as the system or project prompt (Cursor: `.cursor/rules`).
+**Any agent that reads skills** (Claude Code, Codex, Cursor and others): copy the folder into the agent's skills directory.
+```bash
+git clone --depth 1 https://github.com/Raktim94/raktim-ranjit-design-skill ~/.claude/skills/raktim-ranjit-design-skill
+```
+
+**Claude.ai and Claude Desktop**: download `raktim-ranjit-design-skill.zip` from the [latest release](https://github.com/Raktim94/raktim-ranjit-design-skill/releases/latest), then Settings, Capabilities, Skills, Upload.
+
+**Cursor, Codex, Gemini CLI, Windsurf (prompt only)**: paste [`MASTER-PROMPT.md`](MASTER-PROMPT.md) as the system or project prompt (Cursor: `.cursor/rules`).
 
 ## Make your whole team use it
 Add this to a project's `CLAUDE.md` (or `AGENTS.md`) so every UI task loads it, for everyone, every time:
@@ -48,6 +55,13 @@ node ~/.claude/skills/raktim-ranjit-design-skill/scripts/slop-scan.mjs path/to/y
 | `MASTER-PROMPT.md` | Whole system as one self-contained prompt |
 | `references/` | Blacklist, uniqueness engine, surfaces, craft and motion, QA gates, sources |
 | `scripts/` | `slop-scan.mjs`, `install-skills.sh` |
+
+## FAQ
+**How do I stop Claude Code making every website look the same?** Install this skill. It forces a design brief, one signature move, a derived palette and type pairing, and a slop scan before sign-off.
+
+**Does it work with Cursor, Codex or Gemini CLI?** Yes. Use the skill folder where supported, or paste `MASTER-PROMPT.md` as the system prompt.
+
+**Does it cost anything?** No. MIT licensed.
 
 ## Attribution
 Ideas are paraphrased and reorganised, with attribution, from Hallmark (MIT), Emil Kowalski's skills (MIT) and Impeccable (Apache-2.0), plus WCAG 2.2 and Apple HIG principles. See `references/sources.md`.
