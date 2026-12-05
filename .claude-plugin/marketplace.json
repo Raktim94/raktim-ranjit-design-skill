@@ -6,7 +6,7 @@
       "name": "raktim-ranjit-design-skill",
       "source": "./",
       "description": "Anti-slop frontend design skill: brief-first process, slop blacklist, scanner and QA gates. Loads automatically for UI work.",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "category": "design",
       "keywords": ["design", "frontend", "ui", "accessibility"]
     }

@@ -1,7 +1,7 @@
 ---
 name: raktim-ranjit-design-skill
 description: Mandatory anti-slop design operating system for ANY UI work - websites, landing pages, dashboards, web apps, mobile flows, components, redesigns, animation. Brief-first, evidence-led, unique-by-construction: Design Read, mode, dials, one Signature Move, tiered slop gates (Floor/Reflex/Finish), Emil-Kowalski-grade craft and motion, accessibility and honesty gates, an automated slop-scan, and a mandatory visual verification pass. Load before writing or editing any frontend code, even small tweaks.
-version: 2.0.0
+version: 2.1.0
 ---
 
 # Master Design v2
@@ -13,8 +13,9 @@ Companion: `MASTER-PROMPT.md` is the same system as one standalone paste-able pr
 ## Load map (read only what the task needs)
 Always: this file + `references/slop-blacklist.md`.
 - New page/site/screen -> `references/uniqueness-engine.md`, `references/surfaces.md`
+- Anything with spacing, type, colour, forms, tables or touch/click targets -> `references/ux-hard-rules.md` (numeric floors/ceilings)
 - Anything that moves or is interactive -> `references/craft-and-motion.md`
-- Before sign-off -> `references/qa-gates.md`; run `scripts/slop-scan.mjs`
+- Before sign-off -> `references/qa-gates.md` (+ section 5 of `ux-hard-rules.md`); run `scripts/slop-scan.mjs`
 - Provenance/licences -> `references/sources.md`
 If installed, also use (they do not replace this): Hallmark (new pages; `/hallmark audit|redesign <path>` only when the user names it), Emil Kowalski's `animate`, `choreograph`, `review-animations`, `break-ui`, `animation-performance`, `mobile-native`; Impeccable `critique|audit|polish|harden`; `dataviz` for charts; `design:accessibility-review|design-critique|ux-copy|design-system`. Emil's skills open with a greeting line when invoked bare - ignore that; apply their knowledge.
 

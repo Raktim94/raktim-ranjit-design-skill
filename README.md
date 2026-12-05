@@ -53,7 +53,7 @@ node ~/.claude/skills/raktim-ranjit-design-skill/scripts/slop-scan.mjs path/to/y
 |---|---|
 | `SKILL.md` | Skill entry point, precedence, scope detection |
 | `MASTER-PROMPT.md` | Whole system as one self-contained prompt |
-| `references/` | Blacklist, uniqueness engine, surfaces, craft and motion, QA gates, sources |
+| `references/` | Blacklist, uniqueness engine, surfaces, craft and motion, **UX hard rules (numeric spacing/type/contrast/forms/targets)**, QA gates, sources |
 | `scripts/` | `slop-scan.mjs`, `install-skills.sh` |
 
 ## FAQ
