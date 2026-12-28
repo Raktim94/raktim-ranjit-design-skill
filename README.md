@@ -6,7 +6,24 @@ This skill is an open-source design skill and system prompt that makes AI coding
 
 Works with Claude Code (as an Agent Skill), Cursor, Codex, Gemini CLI, Windsurf and any agent that accepts a system prompt.
 
+## See it: raktimranjit.com
+
+Screenshots of [raktimranjit.com](https://www.raktimranjit.com), the author's own site. The patterns it uses are written up in [`references/field-patterns.md`](references/field-patterns.md).
+
+[![Raktim Ranjit website hero: serif headline, real photo, one primary button](docs/screenshots/hero.jpg)](https://www.raktimranjit.com)
+
+| | |
+|---|---|
+| [![Isometric figures explaining four ways of working](docs/screenshots/ways-of-working.jpg)](https://www.raktimranjit.com) | [![Dark product story band with real app screenshots](docs/screenshots/product-story.jpg)](https://www.raktimranjit.com) |
+| [![Product cards with real screenshots](docs/screenshots/real-products.jpg)](https://www.raktimranjit.com) | [![The same page in dark mode](docs/screenshots/dark-mode.jpg)](https://www.raktimranjit.com) |
+
+<p align="center"><a href="https://www.raktimranjit.com"><img src="docs/screenshots/mobile.jpg" width="260" alt="The site recomposed for a phone"></a></p>
+
+Need a site designed like this? [raktimranjit.com](https://www.raktimranjit.com)
+
 ## What you get
+- **Big-type rule**: text 32px and up gets `letter-spacing: -0.04em`, with non-Latin scripts left alone.
+- **Polish and field patterns**: hierarchy, current AI default looks, web behaviour generated UIs miss, and moves from real builds.
 - **Design process**: design brief, one memorable signature move, OKLCH palette, type pairing, hero posture and layout, motion choreography, final report.
 - **Slop blacklist and scanner**: `scripts/slop-scan.mjs` flags generic tells (pure #000/#fff, default font stacks, tracked-caps labels, hero metric templates) in your HTML, CSS, JSX and TSX.
 - **Surface playbooks**: marketing and landing pages, dashboards and SaaS apps, portfolios, forms, e-commerce, local service sites.
@@ -53,7 +70,7 @@ node ~/.claude/skills/raktim-ranjit-design-skill/scripts/slop-scan.mjs path/to/y
 |---|---|
 | `SKILL.md` | Skill entry point, precedence, scope detection |
 | `MASTER-PROMPT.md` | Whole system as one self-contained prompt |
-| `references/` | Blacklist, uniqueness engine, surfaces, craft and motion, **UX hard rules (numeric spacing/type/contrast/forms/targets)**, QA gates, sources |
+| `references/` | Blacklist, uniqueness engine, surfaces, craft and motion, **UX hard rules (numeric spacing/type/contrast/forms/targets)**, polish, field patterns, QA gates, sources |
 | `scripts/` | `slop-scan.mjs`, `install-skills.sh` |
 
 ## FAQ
@@ -64,7 +81,7 @@ node ~/.claude/skills/raktim-ranjit-design-skill/scripts/slop-scan.mjs path/to/y
 **Does it cost anything?** No. MIT licensed.
 
 ## Attribution
-Ideas are paraphrased and reorganised, with attribution, from Hallmark (MIT), Emil Kowalski's skills (MIT) and Impeccable (Apache-2.0), plus WCAG 2.2 and Apple HIG principles. See `references/sources.md`.
+Ideas are paraphrased and reorganised, with attribution, from Hallmark (MIT), Emil Kowalski's skills (MIT) and Impeccable (Apache-2.0), Anthropic frontend-design, taste-skill, Vercel web-interface-guidelines, make-interfaces-feel-better and interface-design, plus WCAG 2.2 and Apple HIG principles. See `references/sources.md`.
 
 ## License
 MIT. Built by [Raktim Ranjit](https://raktimranjit.com) · [GitHub](https://github.com/Raktim94) · [All official links](https://raktimranjit.com/links)

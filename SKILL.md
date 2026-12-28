@@ -1,7 +1,7 @@
 ---
 name: raktim-ranjit-design-skill
 description: Mandatory anti-slop design operating system for ANY UI work - websites, landing pages, dashboards, web apps, mobile flows, components, redesigns, animation. Brief-first, evidence-led, unique-by-construction: Design Read, mode, dials, one Signature Move, tiered slop gates (Floor/Reflex/Finish), Emil-Kowalski-grade craft and motion, accessibility and honesty gates, an automated slop-scan, and a mandatory visual verification pass. Load before writing or editing any frontend code, even small tweaks.
-version: 2.1.0
+version: 2.2.0
 ---
 
 # Master Design v2
@@ -11,7 +11,9 @@ Mission: never ship AI slop. Slop = the statistical median of every template: de
 Companion: `MASTER-PROMPT.md` is the same system as one standalone paste-able prompt (use it with agents that cannot load skills).
 
 ## Load map (read only what the task needs)
-Always: this file + `references/slop-blacklist.md`.
+Always: this file + `references/slop-blacklist.md` + `references/polish.md`.
+New page or redesign: also `references/field-patterns.md`.
+House rule, every build: big text (32px+) gets `letter-spacing: -0.04em` (exceptions and CSS in `polish.md` section 1).
 - New page/site/screen -> `references/uniqueness-engine.md`, `references/surfaces.md`
 - Anything with spacing, type, colour, forms, tables or touch/click targets -> `references/ux-hard-rules.md` (numeric floors/ceilings)
 - Anything that moves or is interactive -> `references/craft-and-motion.md`

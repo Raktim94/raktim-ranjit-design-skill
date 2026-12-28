@@ -22,7 +22,7 @@ Optimise the default view for the 80% daily workflow; tuck the 20% expert contro
 - **Line Height Ratios:**
   - Body prose: `1.45–1.6`
   - Dense UI / table cells: `1.25–1.4`
-  - Headings (`24px+`): `1.1–1.25` with subtle negative letter-spacing (`-0.015em` to `-0.025em`).
+  - Headings (`24px+`): `1.1–1.25` line-height; letter-spacing `-0.02em` at 24-31px, `-0.04em` at 32px+ (house rule, `polish.md` section 1).
 - **Line Length (Measure):** Cap prose/article/description paragraphs at `45ch–75ch` (`max-w-prose` / `~65ch` optimal).
 - **Numeric Discipline:** Apply `font-variant-numeric: tabular-nums` to all tables, prices, timers, KPIs, and counters so digits align vertically and never jitter on update.
 - **Uppercase Restraint:** Never use all-caps for sentences, buttons, or headings. Reserve `uppercase` strictly for tiny micro-eyebrows/category tags (`11px–12px`, `font-weight: 600`, `letter-spacing: 0.05em–0.08em`).

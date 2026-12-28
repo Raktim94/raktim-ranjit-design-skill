@@ -30,12 +30,12 @@ F19 Touch targets >=44px (app UI 32-40 visual with 44 hit area).
 F20 Tooltip focus delay is 0 (hover delay 800-1000ms). Auto-rotating content must pause on hover/focus and have a visible pause control past 5s.
 F21 No auto-playing video without `muted playsinline`; no `loading="lazy"` on the LCP image.
 F22 Decorative SVG/canvas has `aria-hidden="true"` or a label.
-F23 House rules (stricter than the field): no eyebrow labels above headings; no tracked-caps labels (UPPERCASE with letter-spacing >0.03em) except wordmarks and, in this repo, tags/badges per CLAUDE.md; no middle-dot-joined meta strings; no arrows glued to link text ("Learn more ->"); no decorative status dots; no rotated vertical text/scroll cues.
+F23 House rules (stricter than the field): no eyebrow labels above headings; no tracked-caps labels (UPPERCASE with letter-spacing >0.03em) except wordmarks and, tags/badges where the project's own rules allow them; no middle-dot-joined meta strings; no arrows glued to link text ("Learn more ->"); no decorative status dots; no rotated vertical text/scroll cues.
 F24 [auto] Copy tells: Lorem ipsum, John/Jane Doe, Acme, startup clichés (see COPY list), em/en dashes in marketing copy, stock second CTA ("Learn more"/"Book a demo" beside the primary), "Oops".
 
 ## REFLEX
-R1  [auto] Inter, Roboto, Open Sans, Lato, Poppins, Montserrat, Raleway, Work Sans, DM Sans, Plus Jakarta Sans, Nunito, Source Sans, Arial/system as display or body. (Repo CLAUDE.md bans Inter/Roboto/Open Sans outright.)
-R2  Saturated faces need an argument in the brief: Playfair Display, Cormorant, DM Serif Display, Fraunces, Instrument Serif, Space Grotesk, Geist, Instrument Sans, Bebas Neue. (In acweb Geist/Fraunces/Instrument Serif are CLAUDE.md-approved; still state why.)
+R1  [auto] Inter, Roboto, Open Sans, Lato, Poppins, Montserrat, Raleway, Work Sans, DM Sans, Plus Jakarta Sans, Nunito, Source Sans, Arial/system as display or body. (A project's own rules may ban some outright.)
+R2  Saturated faces need an argument in the brief: Playfair Display, Cormorant, DM Serif Display, Fraunces, Instrument Serif, Space Grotesk, Geist, Instrument Sans, Bebas Neue. (A project's own rules may approve some; still state why.)
 R3  Card tells: 3 equal columns of icon-above-heading tiles; icon in a rounded tint tile; thick coloured side-stripe on a card/alert (>1px border-left).
 R4  The AI template: hero, three features, CTA band, footer. Or the same section shape as a sibling site.
 R5  Every section separated the same way with the same gap. Gap under 120px between sections at 1440 (64 where paper changes). Vary rungs of the surface ladder.
