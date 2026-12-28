@@ -42,7 +42,7 @@ Restart Claude Code, then just ask: *"Design a landing page for my bakery"* or *
 **Claude Code plugin** (updates with `/plugin update`):
 ```
 /plugin marketplace add Raktim94/raktim-ranjit-design-skill
-/plugin install raktim-ranjit-design-skill --marketplace Raktim94/raktim-ranjit-design-skill
+/plugin install raktim-ranjit-design-skill@raktim-ranjit
 ```
 
 **Any agent that reads skills** (Claude Code, Codex, Cursor and others): copy the folder into the agent's skills directory.
