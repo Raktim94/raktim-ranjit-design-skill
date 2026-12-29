@@ -6,6 +6,20 @@ This skill is an open-source design skill and system prompt that makes AI coding
 
 Works with Claude Code (as an Agent Skill), Cursor, Codex, Gemini CLI, Windsurf and any agent that accepts a system prompt.
 
+## Websites by Raktim Ranjit
+
+Live client websites designed and built by the author.
+
+[![North Shore Insurance Agency website homepage](docs/screenshots/site-north-shore-insurance.jpg)](https://www.northshoreinsuranceagencyllc.com/)<br>**[North Shore Insurance Agency](https://www.northshoreinsuranceagencyllc.com/)** · Wilmette, Illinois
+
+| | |
+|---|---|
+| [![PKUSS Hotel & Restaurant website homepage](docs/screenshots/site-pkuss.jpg)](https://www.pkussfood.com/)<br>**[PKUSS Hotel & Restaurant](https://www.pkussfood.com/)** · Purulia, West Bengal | [![Mishti Jain website homepage](docs/screenshots/site-mishti-jain.jpg)](https://www.mishtijain.com/)<br>**[Mishti Jain](https://www.mishtijain.com/)** · LinkedIn ghostwriter |
+| [![Chattime Cafe website homepage](docs/screenshots/site-chattime-cafe.jpg)](https://www.chattimecafe.com/)<br>**[Chattime Cafe](https://www.chattimecafe.com/)** · Midnapore, West Bengal | [![Visions of Splendor website homepage](docs/screenshots/site-visions-of-splendor.jpg)](https://www.splendoreventdesign.com/)<br>**[Visions of Splendor](https://www.splendoreventdesign.com/)** · Columbus, Ohio |
+| [![Calle's Pressure Washing website homepage](docs/screenshots/site-calles-pressure-washing.jpg)](https://www.callespressurewashing.com/)<br>**[Calle's Pressure Washing](https://www.callespressurewashing.com/)** · Turlock, California |  |
+
+More at [raktimranjit.com/projects](https://www.raktimranjit.com/projects#websites).
+
 ## See it: raktimranjit.com
 
 Screenshots of [raktimranjit.com](https://www.raktimranjit.com), the author's own site. The patterns it uses are written up in [`references/field-patterns.md`](references/field-patterns.md).
