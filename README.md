@@ -14,8 +14,9 @@ Live client websites designed and built by the author.
 
 | | |
 |---|---|
-| [![PKUSS Hotel & Restaurant website homepage](docs/screenshots/site-pkuss.jpg)](https://www.pkussfood.com/)<br>**[PKUSS Hotel & Restaurant](https://www.pkussfood.com/)** · Purulia, West Bengal | [![Mishti Jain website homepage](docs/screenshots/site-mishti-jain.jpg)](https://www.mishtijain.com/)<br>**[Mishti Jain](https://www.mishtijain.com/)** · LinkedIn ghostwriter |
-| [![Chattime Cafe website homepage](docs/screenshots/site-chattime-cafe.jpg)](https://www.chattimecafe.com/)<br>**[Chattime Cafe](https://www.chattimecafe.com/)** · Midnapore, West Bengal | [![Visions of Splendor website homepage](docs/screenshots/site-visions-of-splendor.jpg)](https://www.splendoreventdesign.com/)<br>**[Visions of Splendor](https://www.splendoreventdesign.com/)** · Columbus, Ohio |
+| [![Brands Mac website homepage](docs/screenshots/site-brands-mac.jpg)](https://www.brandsmac.com/)<br>**[Brands Mac](https://www.brandsmac.com/)** · Personal branding agency, India | [![PKUSS Hotel & Restaurant website homepage](docs/screenshots/site-pkuss.jpg)](https://www.pkussfood.com/)<br>**[PKUSS Hotel & Restaurant](https://www.pkussfood.com/)** · Purulia, West Bengal |
+| [![Mishti Jain website homepage](docs/screenshots/site-mishti-jain.jpg)](https://www.mishtijain.com/)<br>**[Mishti Jain](https://www.mishtijain.com/)** · LinkedIn ghostwriter | [![Chattime Cafe website homepage](docs/screenshots/site-chattime-cafe.jpg)](https://www.chattimecafe.com/)<br>**[Chattime Cafe](https://www.chattimecafe.com/)** · Midnapore, West Bengal |
+| [![Visions of Splendor website homepage](docs/screenshots/site-visions-of-splendor.jpg)](https://www.splendoreventdesign.com/)<br>**[Visions of Splendor](https://www.splendoreventdesign.com/)** · Columbus, Ohio | [![Calle's Pressure Washing website homepage](docs/screenshots/site-calles-pressure-washing.jpg)](https://www.callespressurewashing.com/)<br>**[Calle's Pressure Washing](https://www.callespressurewashing.com/)** · Turlock, California |
 
 More at [raktimranjit.com/projects](https://www.raktimranjit.com/projects#websites).
 
